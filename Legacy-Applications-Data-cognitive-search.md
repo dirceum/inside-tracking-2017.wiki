@@ -6,8 +6,5 @@ Another obstacle is the difficulty on acquiring that kind of information. Usuall
 
 _**Objective:**_
 
-The main objective of this initiative is to address this lack of BAU knowledge. By using the "Document Conversion" and "Natural Language Understanding" Watson APIs
-
- with BAU (Business As Usual) knowledge which is usually a "tribal knowledge" and not stored in some way that teams can access real time to retrieve information that is required to attend a new business need or requirement.
-
-This knowledge base would be built by loading several types of application documents (High Level Documents, Interface Documents, Test Documents, etc...) and turn the information available for the user (developer/tester/designer) in a structured way.pode
+The main objective of this initiative is to address this lack of BAU knowledge. In order to accomplish that, a knowledge base will be built to store those BAU rules and terms. This knowledge base would be built by loading several types of application documents (High Level Documents, Interface Documents, Testing Documents, etc...) and turn the information available for any user in a structured way.
+This would be possible by using the "Document Conversion" and "Natural Language Understanding" Watson APIs.
